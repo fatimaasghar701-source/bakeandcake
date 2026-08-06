@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "890072701848",
+    "project_id": "bakeandcake-82bb8",
+    "storage_bucket": "bakeandcake-82bb8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890072701848:android:f1d5425b57dcad2e60e9ed",
+        "android_client_info": {
+          "package_name": "com.example.bakeandcake"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCDf9ARYLFd2MB0IL4XCHcR-HCBTzO1hw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
