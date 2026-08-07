@@ -41,93 +41,6 @@ class BeefPattyDetail extends StatelessWidget {
                 ),
                 const SizedBox(height: 20),
                 Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Text(
-                      "Beef & Onion Patty",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 22,
-                        color: theme.textTheme.titleLarge?.color,
-                      ),
-                    ),
-                    const Text(
-                      "\$5.0",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 24,
-                        color: AppTheme.primaryColor,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 10),
-                Row(
-                  children: [
-                    const Icon(Icons.star, color: Colors.amber, size: 20),
-                    const SizedBox(width: 5),
-                    Text(
-                      "4.7",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 16,
-                        color: theme.textTheme.bodyLarge?.color,
-                      ),
-                    ),
-                    const SizedBox(width: 5),
-                    Text(
-                      "(84)",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        color: theme.textTheme.bodyMedium?.color,
-                        fontSize: 14,
-                      ),
-                    ),
-                    const SizedBox(width: 10),
-                    const Text(
-                      "See reviews",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        color: AppTheme.primaryColor,
-                        fontSize: 14,
-                        decoration: TextDecoration.underline,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 14),
-                Text(
-                  "A golden, flaky pastry crust filled with a savory mixture of seasoned minced beef and caramelised onions. This hearty patty is a classic hand-held meal that's perfect for on-the-go snacking.",
-                  style: TextStyle(
-                    fontFamily: "NunitoSans",
-                    fontSize: 12,
-                    color: theme.textTheme.bodyLarge?.color,
-                    height: 1.5,
-                  ),
-                ),
-                const SizedBox(height: 10),
-                Text(
-                  "Allergen: Gluten",
-                  style: TextStyle(
-                    fontFamily: "NunitoSans",
-                    fontSize: 13,
-                    color: theme.textTheme.bodyMedium?.color,
-                    fontStyle: FontStyle.italic,
-                  ),
-                ),
-                const SizedBox(height: 20),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    _buildSizeButton(context, "Regular", true),
-                    _buildSizeButton(context, "Large", false),
-                  ],
-                ),
-                const SizedBox(height: 25),
-                Row(
                   children: [
                     Icon(Icons.edit_outlined, color: theme.textTheme.bodyMedium?.color, size: 20),
                     const SizedBox(width: 10),
@@ -215,28 +128,6 @@ class BeefPattyDetail extends StatelessWidget {
     );
   }
 
-  Widget _buildSizeButton(BuildContext context, String text, bool isSelected) {
-    final theme = Theme.of(context);
-    return Container(
-      width: 100,
-      height: 35,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        color: isSelected ? AppTheme.primaryColor : theme.cardColor,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(
-          color: isSelected ? AppTheme.primaryColor : theme.dividerColor,
-        ),
-      ),
-      child: Text(
-        text,
-        style: TextStyle(
-          fontFamily: "NunitoSans",
-          fontSize: 14,
-          fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-          color: isSelected ? Colors.white : theme.textTheme.bodyLarge?.color,
-        ),
-      ),
-    );
-  }
+  
 }
+

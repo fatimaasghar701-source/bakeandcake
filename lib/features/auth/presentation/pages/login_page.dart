@@ -57,7 +57,7 @@ class _LoginScreenState extends State<LoginScreen> {
       backgroundColor: Colors.white,
       body: Stack(
         children: [
-          // 1. TOP RIGHT PURPLE GLOW
+
           Positioned(
             top: -150,
             right: -100,
@@ -76,7 +76,7 @@ class _LoginScreenState extends State<LoginScreen> {
             ),
           ),
 
-          // 2. MAIN CONTENT
+
           SafeArea(
             child: SingleChildScrollView(
               padding: const EdgeInsets.symmetric(horizontal: 35),
@@ -87,7 +87,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   children: [
                     const SizedBox(height: 120),
 
-                    // TITLE
+
                     const Text(
                       "Login",
                       style: TextStyle(

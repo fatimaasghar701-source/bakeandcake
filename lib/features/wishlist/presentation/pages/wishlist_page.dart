@@ -9,7 +9,7 @@ class WishlistPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    // 1. Get the wishlist items from our Provider
+
     final wishlist = Provider.of<WishlistProvider>(context);
     final items = wishlist.items;
 
@@ -55,7 +55,7 @@ class WishlistPage extends StatelessWidget {
                   title: product.title,
                   price: product.price,
                   onTap: () {
-                    // Navigate to details if needed
+
                   },
                 );
               },

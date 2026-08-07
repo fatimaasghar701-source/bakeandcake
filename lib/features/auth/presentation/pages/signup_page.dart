@@ -75,7 +75,6 @@ class _SignupScreenState extends State<SignupScreen> {
             ),
           ),
 
-          // 2. BACK BUTTON
           Positioned(
             top: 50,
             left: 20,

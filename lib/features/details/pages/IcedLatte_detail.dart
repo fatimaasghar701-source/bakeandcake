@@ -41,93 +41,6 @@ class IcedLatteDetail extends StatelessWidget {
                 ),
                 const SizedBox(height: 20),
                 Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Text(
-                      "Iced Latte",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 22,
-                        color: theme.textTheme.titleLarge?.color,
-                      ),
-                    ),
-                    const Text(
-                      "\$3",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 24,
-                        color: AppTheme.primaryColor,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 10),
-                Row(
-                  children: [
-                    const Icon(Icons.star, color: Colors.amber, size: 20),
-                    const SizedBox(width: 5),
-                    Text(
-                      "4.5",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 16,
-                        color: theme.textTheme.bodyLarge?.color,
-                      ),
-                    ),
-                    const SizedBox(width: 5),
-                    Text(
-                      "(54)",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        color: theme.textTheme.bodyMedium?.color,
-                        fontSize: 14,
-                      ),
-                    ),
-                    const SizedBox(width: 10),
-                    const Text(
-                      "See reviews",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        color: AppTheme.primaryColor,
-                        fontSize: 14,
-                        decoration: TextDecoration.underline,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 14),
-                Text(
-                  "A refreshing espresso-based drink with chilled milk and ice. Silky smooth and perfectly balanced, it's the ideal choice for coffee lovers who prefer a milder, creamier taste.",
-                  style: TextStyle(
-                    fontFamily: "NunitoSans",
-                    fontSize: 12,
-                    color: theme.textTheme.bodyLarge?.color,
-                    height: 1.5,
-                  ),
-                ),
-                const SizedBox(height: 10),
-                Text(
-                  "Contains: Caffeine, Dairy",
-                  style: TextStyle(
-                    fontFamily: "NunitoSans",
-                    fontSize: 13,
-                    color: theme.textTheme.bodyMedium?.color,
-                    fontStyle: FontStyle.italic,
-                  ),
-                ),
-                const SizedBox(height: 20),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    _buildSizeButton(context, "Regular", true),
-                    _buildSizeButton(context, "Large", false),
-                  ],
-                ),
-                const SizedBox(height: 25),
-                Row(
                   children: [
                     Icon(Icons.edit_outlined, color: theme.textTheme.bodyMedium?.color, size: 20),
                     const SizedBox(width: 10),
@@ -215,28 +128,6 @@ class IcedLatteDetail extends StatelessWidget {
     );
   }
 
-  Widget _buildSizeButton(BuildContext context, String text, bool isSelected) {
-    final theme = Theme.of(context);
-    return Container(
-      width: 100,
-      height: 35,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        color: isSelected ? AppTheme.primaryColor : theme.cardColor,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(
-          color: isSelected ? AppTheme.primaryColor : theme.dividerColor,
-        ),
-      ),
-      child: Text(
-        text,
-        style: TextStyle(
-          fontFamily: "NunitoSans",
-          fontSize: 14,
-          fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-          color: isSelected ? Colors.white : theme.textTheme.bodyLarge?.color,
-        ),
-      ),
-    );
-  }
+  
 }
+

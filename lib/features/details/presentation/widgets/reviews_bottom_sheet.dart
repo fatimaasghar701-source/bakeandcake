@@ -60,32 +60,17 @@ class ReviewsBottomSheet extends StatelessWidget {
                   separatorBuilder: (context, index) => const Divider(),
                   itemBuilder: (context, index) {
                     final review = reviews[index];
-                    // Get initials for avatar
-                    String initials = "";
-                    if (review.fullName.isNotEmpty) {
-                      List<String> parts = review.fullName.split(" ");
-                      if (parts.length > 1) {
-                        initials = parts[0][0] + parts[parts.length - 1][0];
-                      } else {
-                        initials = parts[0][0];
-                      }
-                    }
 
                     return Padding(
                       padding: const EdgeInsets.symmetric(vertical: 8.0),
                       child: Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
+
                           CircleAvatar(
                             radius: 25,
-                            backgroundColor: AppTheme.primaryColor.withValues(alpha: 0.1),
-                            child: Text(
-                              initials.toUpperCase(),
-                              style: const TextStyle(
-                                color: AppTheme.primaryColor,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
+                            backgroundColor: Colors.grey[200],
+                            backgroundImage: NetworkImage(review.avatarUrl),
                           ),
                           const SizedBox(width: 15),
                           Expanded(

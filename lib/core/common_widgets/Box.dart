@@ -27,9 +27,9 @@ class Box extends StatelessWidget {
     final size = MediaQuery.of(context).size;
     final theme = Theme.of(context);
 
-    // Create a product object for this box
+
     final product = Product(
-      id: title, // Using title as ID for now
+      id: title,
       image: image,
       title: title,
       price: price,
@@ -57,7 +57,7 @@ class Box extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Image part
+
             Expanded(
               child: Stack(
                 children: [
@@ -70,7 +70,7 @@ class Box extends StatelessWidget {
                       fit: BoxFit.cover,
                     ),
                   ),
-                  // LIKE BUTTON (Heart icon)
+
                   Positioned(
                     top: 10,
                     right: 10,
@@ -131,7 +131,7 @@ class Box extends StatelessWidget {
                           fontFamily: "NunitoSans",
                         ),
                       ),
-                      // Add button
+
                       Container(
                         padding: const EdgeInsets.all(4),
                         decoration: const BoxDecoration(

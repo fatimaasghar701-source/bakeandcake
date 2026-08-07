@@ -9,14 +9,14 @@ class ProfilePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final user = FirebaseAuth.instance.currentUser;
-    // final primaryColor = AppTheme.primaryColor;
+
 
     return Scaffold(
       backgroundColor: Colors.white,
       body: SingleChildScrollView(
         child: Column(
           children: [
-            // 1. TOP PURPLE SECTION (Header)
+
             Stack(
               clipBehavior: Clip.none,
               children: [
@@ -24,7 +24,7 @@ class ProfilePage extends StatelessWidget {
                   height: 250,
                   width: double.infinity,
                   decoration: const BoxDecoration(
-                    color: AppTheme.primaryColor, // Purple color from design
+                    color: AppTheme.primaryColor,
                     borderRadius: BorderRadius.vertical(bottom: Radius.circular(50)),
                   ),
                   child: Stack(
@@ -37,7 +37,7 @@ class ProfilePage extends StatelessWidget {
                           onPressed: () {},
                         ),
                       ),
-                      // Decorative elements placeholders
+
                       Positioned(top: 60, right: 30, child: Opacity(opacity: 0.1, child: Icon(Icons.circle, size: 80, color: Colors.white))),
                       Positioned(top: 140, left: 30, child: Opacity(opacity: 0.1, child: Icon(Icons.close, size: 40, color: Colors.white))),
                     ],
@@ -65,7 +65,7 @@ class ProfilePage extends StatelessWidget {
             
             const SizedBox(height: 65),
             
-            // 2. NAME & LOCATION
+
             Text(
               user?.displayName ?? "Fatima",
               style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
@@ -83,7 +83,7 @@ class ProfilePage extends StatelessWidget {
             
             const SizedBox(height: 25),
             
-            // 3. STATS (Likes, Followers, Following)
+
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
@@ -94,8 +94,7 @@ class ProfilePage extends StatelessWidget {
             ),
             
             const SizedBox(height: 30),
-            
-            // 4. ACTION BUTTONS
+
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -127,7 +126,7 @@ class ProfilePage extends StatelessWidget {
             
             const SizedBox(height: 40),
             
-            // 5. MENU LIST (Purple list like the drawer in image)
+
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 20),
               child: Container(

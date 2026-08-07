@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 class AppTheme {
-  // The primary color from Onboarding3 button (Orange/Red shade)
+
   static const Color primaryColor = Color(0xFFFF6433); 
-  static const Color secondaryColor = Color(0xFFC493FB); // Purple shade from Profile
+  static const Color secondaryColor = Color(0xFFC493FB);
 
   static final ThemeData lightTheme = ThemeData(
     primaryColor: primaryColor,
@@ -30,7 +30,7 @@ class AppTheme {
       filled: true,
       fillColor: Colors.white,
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(30), // Pill shaped
+        borderRadius: BorderRadius.circular(30),
         borderSide: const BorderSide(color: Colors.black12),
       ),
       enabledBorder: OutlineInputBorder(

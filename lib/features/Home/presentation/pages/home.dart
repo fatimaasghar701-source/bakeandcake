@@ -26,7 +26,7 @@ class Home extends StatefulWidget {
 class _HomeState extends State<Home> {
   int _currentIndex = 0;
 
-  // List of screens for the Bottom Navigation Bar
+
   final List<Widget> _pages = [
     const HomeScreenContent(), 
     const WishlistPage(),      
@@ -37,8 +37,7 @@ class _HomeState extends State<Home> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    
-    // Safely get colors from theme or use defaults to prevent null errors
+
     final selectedColor = theme.bottomNavigationBarTheme.selectedItemColor ?? AppTheme.primaryColor;
     final unselectedColor = theme.bottomNavigationBarTheme.unselectedItemColor ?? Colors.grey;
 

@@ -14,8 +14,7 @@ class TiramisuDetail extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final cart = Provider.of<CartProvider>(context, listen: false);
-    
-    // Create product object for this page
+
     final product = Product(
       id: "Classic Tiramisu",
       image: 'assets/images/cake2.png',
@@ -33,7 +32,7 @@ class TiramisuDetail extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const SizedBox(height: 10),
-                // Header
+
                 Row(
                   children: [
                     GestureDetector(
@@ -41,7 +40,7 @@ class TiramisuDetail extends StatelessWidget {
                       child: Icon(Icons.arrow_back, color: theme.iconTheme.color),
                     ),
                     const Spacer(),
-                    // LIKE BUTTON (Functional)
+                    
                     Consumer<WishlistProvider>(
                       builder: (context, wishlist, child) {
                         final isLiked = wishlist.isFavorite(product);
@@ -99,7 +98,7 @@ class TiramisuDetail extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(height: 10),
-                // Rating
+              
                 Row(
                   children: [
                     const Icon(Icons.star, color: Colors.amber, size: 20),
@@ -145,7 +144,7 @@ class TiramisuDetail extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(height: 14),
-                // Description
+                
                 Text(
                   "Indulge in the authentic taste of Italy with our delicate Tiramisu. Layers of espresso-soaked ladyfingers and smooth mascarpone cream, lightly dusted with premium cocoa powder for a heavenly finish.",
                   style: TextStyle(
@@ -167,17 +166,6 @@ class TiramisuDetail extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 20),
-                // Size selection
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    _buildSizeButton(context, "Small", false),
-                    _buildSizeButton(context, "Medium", true),
-                    _buildSizeButton(context, "Large", false),
-                    _buildSizeButton(context, "Family", false),
-                  ],
-                ),
-                const SizedBox(height: 25),
                 // Wording option
                 Row(
                   children: [
@@ -271,29 +259,5 @@ class TiramisuDetail extends StatelessWidget {
       ),
     );
   }
-
-  Widget _buildSizeButton(BuildContext context, String text, bool isSelected) {
-    final theme = Theme.of(context);
-    return Container(
-      width: 70,
-      height: 35,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        color: isSelected ? AppTheme.primaryColor : theme.cardColor,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(
-          color: isSelected ? AppTheme.primaryColor : theme.dividerColor,
-        ),
-      ),
-      child: Text(
-        text,
-        style: TextStyle(
-          fontFamily: "NunitoSans",
-          fontSize: 14,
-          fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-          color: isSelected ? Colors.white : theme.textTheme.bodyLarge?.color,
-        ),
-      ),
-    );
-  }
 }
+

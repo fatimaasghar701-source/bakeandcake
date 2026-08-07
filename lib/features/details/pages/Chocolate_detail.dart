@@ -169,17 +169,6 @@ class ChocolateDetail extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 20),
-                // Size selection
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    _buildSizeButton(context, "16 cm", false),
-                    _buildSizeButton(context, "20 cm", true),
-                    _buildSizeButton(context, "22 cm", false),
-                    _buildSizeButton(context, "24 cm", false),
-                  ],
-                ),
-                const SizedBox(height: 25),
                 // Wording option
                 Row(
                   children: [
@@ -273,29 +262,5 @@ class ChocolateDetail extends StatelessWidget {
       ),
     );
   }
-
-  Widget _buildSizeButton(BuildContext context, String text, bool isSelected) {
-    final theme = Theme.of(context);
-    return Container(
-      width: 70,
-      height: 35,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        color: isSelected ? AppTheme.primaryColor : theme.cardColor,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(
-          color: isSelected ? AppTheme.primaryColor : theme.dividerColor,
-        ),
-      ),
-      child: Text(
-        text,
-        style: TextStyle(
-          fontFamily: "NunitoSans",
-          fontSize: 14,
-          fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-          color: isSelected ? Colors.white : theme.textTheme.bodyLarge?.color,
-        ),
-      ),
-    );
-  }
 }
+

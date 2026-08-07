@@ -1,4 +1,3 @@
-// 1. IMPORTS
 import 'package:bakeandcake/core/theme/app_theme.dart';
 import 'package:bakeandcake/features/Splash/splash_screen.dart';
 import 'package:bakeandcake/features/wishlist/data/provider/wishlist_provider.dart';
@@ -8,7 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'firebase_options.dart';
 
-// 2. MAIN FUNCTION
+
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
@@ -27,7 +26,6 @@ void main() async {
   );
 }
 
-// 3. THE ROOT WIDGET
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 

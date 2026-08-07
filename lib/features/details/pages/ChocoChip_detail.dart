@@ -41,94 +41,6 @@ class ChocoChipDetail extends StatelessWidget {
                 ),
                 const SizedBox(height: 20),
                 Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Text(
-                      "Choco Chip Cookies",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 22,
-                        color: theme.textTheme.titleLarge?.color,
-                      ),
-                    ),
-                    const Text(
-                      "\$3",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 24,
-                        color: AppTheme.primaryColor,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 10),
-                Row(
-                  children: [
-                    const Icon(Icons.star, color: Colors.amber, size: 20),
-                    const SizedBox(width: 5),
-                    Text(
-                      "4.8",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        fontWeight: FontWeight.bold,
-                        fontSize: 16,
-                        color: theme.textTheme.bodyLarge?.color,
-                      ),
-                    ),
-                    const SizedBox(width: 5),
-                    Text(
-                      "(210)",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        color: theme.textTheme.bodyMedium?.color,
-                        fontSize: 14,
-                      ),
-                    ),
-                    const SizedBox(width: 10),
-                    const Text(
-                      "See reviews",
-                      style: TextStyle(
-                        fontFamily: "NunitoSans",
-                        color: AppTheme.primaryColor,
-                        fontSize: 14,
-                        decoration: TextDecoration.underline,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 14),
-                Text(
-                  "Classic, chewy cookies loaded with premium dark chocolate chips. Baked to perfection with a hint of vanilla and sea salt, these cookies are a timeless favorite for all ages.",
-                  style: TextStyle(
-                    fontFamily: "NunitoSans",
-                    fontSize: 12,
-                    color: theme.textTheme.bodyLarge?.color,
-                    height: 1.5,
-                  ),
-                ),
-                const SizedBox(height: 10),
-                Text(
-                  "Allergen: Gluten, Egg, Dairy, Soy",
-                  style: TextStyle(
-                    fontFamily: "NunitoSans",
-                    fontSize: 13,
-                    color: theme.textTheme.bodyMedium?.color,
-                    fontStyle: FontStyle.italic,
-                  ),
-                ),
-                const SizedBox(height: 20),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    _buildSizeButton(context, "Single", false),
-                    _buildSizeButton(context, "Pack of 6", true),
-                    _buildSizeButton(context, "Pack of 12", false),
-                  ],
-                ),
-                const SizedBox(height: 25),
-                Row(
                   children: [
                     Icon(Icons.edit_outlined, color: theme.textTheme.bodyMedium?.color, size: 20),
                     const SizedBox(width: 10),
@@ -216,28 +128,6 @@ class ChocoChipDetail extends StatelessWidget {
     );
   }
 
-  Widget _buildSizeButton(BuildContext context, String text, bool isSelected) {
-    final theme = Theme.of(context);
-    return Container(
-      width: 80,
-      height: 35,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        color: isSelected ? AppTheme.primaryColor : theme.cardColor,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(
-          color: isSelected ? AppTheme.primaryColor : theme.dividerColor,
-        ),
-      ),
-      child: Text(
-        text,
-        style: TextStyle(
-          fontFamily: "NunitoSans",
-          fontSize: 14,
-          fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
-          color: isSelected ? Colors.white : theme.textTheme.bodyLarge?.color,
-        ),
-      ),
-    );
-  }
+  
 }
+
